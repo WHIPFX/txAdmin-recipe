@@ -204,9 +204,9 @@ tasks:
           ,@('https://github.com/WHIPFX/whip_media_props/releases/download/v1.0.0/whip_media_props-1.zip', 'resources/[assets]/[media]/whip_media_props', 0, '')
           ,@('https://github.com/WHIPFX/whip_media_props/releases/download/v1.0.0/whip_media_props-2.zip', 'resources/[assets]/[media]/whip_media_props', 0, '')
           ,@('https://github.com/WHIPFX/whip_media_props/releases/download/v1.0.0/whip_media_props-3.zip', 'resources/[assets]/[media]/whip_media_props', 0, '')
-          ,@('https://github.com/WHIPFX/whip_media_previews/releases/download/v1.0.0/whip_media_previews-1.zip', 'resources/[assets]/[media]/whip_media_previews', 0, '')
-          ,@('https://github.com/WHIPFX/whip_media_previews/releases/download/v1.0.0/whip_media_previews-2.zip', 'resources/[assets]/[media]/whip_media_previews', 0, '')
-          ,@('https://github.com/WHIPFX/whip_media_previews/releases/download/v1.0.0/whip_media_previews-3.zip', 'resources/[assets]/[media]/whip_media_previews', 0, '')
+          ,@('https://github.com/WHIPFX/whip_media_previews/releases/download/v1.0.1/whip_media_previews-1.zip', 'resources/[assets]/[media]/whip_media_previews', 0, '')
+          ,@('https://github.com/WHIPFX/whip_media_previews/releases/download/v1.0.1/whip_media_previews-2.zip', 'resources/[assets]/[media]/whip_media_previews', 0, '')
+          ,@('https://github.com/WHIPFX/whip_media_previews/releases/download/v1.0.1/whip_media_previews-3.zip', 'resources/[assets]/[media]/whip_media_previews', 0, '')
       )
 
       function Test-Part($file, $size, $sha) {
@@ -303,9 +303,9 @@ tasks:
       get 'https://github.com/WHIPFX/whip_media_props/releases/download/v1.0.0/whip_media_props-1.zip' 'resources/[assets]/[media]/whip_media_props' 0 ''
       get 'https://github.com/WHIPFX/whip_media_props/releases/download/v1.0.0/whip_media_props-2.zip' 'resources/[assets]/[media]/whip_media_props' 0 ''
       get 'https://github.com/WHIPFX/whip_media_props/releases/download/v1.0.0/whip_media_props-3.zip' 'resources/[assets]/[media]/whip_media_props' 0 ''
-      get 'https://github.com/WHIPFX/whip_media_previews/releases/download/v1.0.0/whip_media_previews-1.zip' 'resources/[assets]/[media]/whip_media_previews' 0 ''
-      get 'https://github.com/WHIPFX/whip_media_previews/releases/download/v1.0.0/whip_media_previews-2.zip' 'resources/[assets]/[media]/whip_media_previews' 0 ''
-      get 'https://github.com/WHIPFX/whip_media_previews/releases/download/v1.0.0/whip_media_previews-3.zip' 'resources/[assets]/[media]/whip_media_previews' 0 ''
+      get 'https://github.com/WHIPFX/whip_media_previews/releases/download/v1.0.1/whip_media_previews-1.zip' 'resources/[assets]/[media]/whip_media_previews' 0 ''
+      get 'https://github.com/WHIPFX/whip_media_previews/releases/download/v1.0.1/whip_media_previews-2.zip' 'resources/[assets]/[media]/whip_media_previews' 0 ''
+      get 'https://github.com/WHIPFX/whip_media_previews/releases/download/v1.0.1/whip_media_previews-3.zip' 'resources/[assets]/[media]/whip_media_previews' 0 ''
       rm -rf "$tmp"
       echo "Done. Start the server: the ensure [assets] line in server.cfg starts the new packs."
 
