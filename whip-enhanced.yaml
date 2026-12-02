@@ -154,7 +154,7 @@ tasks:
 
   - action: download_github
     src: WHIPFX/whip_graphics
-    ref: v2.1.0
+    ref: v2.1.1
     dest: ./resources/[assets]/whip_graphics
 
   # ---- Chameleon Paint, in [assets]: WildBrick142's ramps for whip_autos' Chameleon paints (theirs, not WHIP's) ------

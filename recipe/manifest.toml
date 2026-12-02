@@ -199,7 +199,7 @@ note = "whip_homes_mirrorpark {tag}, as its release's zips for this game (made b
 [[section.resource]]
 name = "whip_graphics"
 repo = "WHIPFX/whip_graphics"
-tag = "v2.1.0"
+tag = "v2.1.1"
 dest = "./resources/[assets]/whip_graphics"
 github = "source"
 
