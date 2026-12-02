@@ -93,7 +93,7 @@ tasks:
 
   - action: download_github
     src: WHIPFX/whip_loadingscreen
-    ref: v1.6.2
+    ref: v1.6.3
     dest: ./resources/whip_loadingscreen
 
   - action: download_github

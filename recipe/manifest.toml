@@ -108,7 +108,7 @@ note = "whip_gunny {tag}, as its release's zips for this game (made by tools/rel
 [[section.resource]]
 name = "whip_loadingscreen"
 repo = "WHIPFX/whip_loadingscreen"
-tag = "v1.6.2"
+tag = "v1.6.3"
 dest = "./resources/whip_loadingscreen"
 github = "source"
 
