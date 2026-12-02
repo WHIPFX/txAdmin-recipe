@@ -190,7 +190,7 @@ title = "WHIP's map packs, in [assets]"
 [[section.resource]]
 name = "whip_homes_mirrorpark"
 repo = "WHIPFX/whip_homes_mirrorpark"
-tag = "v1.0.1"
+tag = "v1.0.2"
 dest = "./resources/[assets]/whip_homes_mirrorpark"
 github = "release-zips"
 parts = { legacy = 2, enhanced = 2 }
