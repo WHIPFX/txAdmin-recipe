@@ -207,10 +207,10 @@ tasks:
           ,@('https://github.com/WHIPFX/whip_media_clothing_male/releases/download/v1.0.0/whip_media_clothing_male-2.zip', 'resources/[assets]/[media]/whip_media_clothing_male', 0, '')
           ,@('https://github.com/WHIPFX/whip_media_clothing_male/releases/download/v1.0.0/whip_media_clothing_male-3.zip', 'resources/[assets]/[media]/whip_media_clothing_male', 0, '')
           ,@('https://github.com/WHIPFX/whip_media_clothing_male/releases/download/v1.0.0/whip_media_clothing_male-4.zip', 'resources/[assets]/[media]/whip_media_clothing_male', 0, '')
-          ,@('https://github.com/WHIPFX/whip_media_clothing_female/releases/download/v1.0.0/whip_media_clothing_female-1.zip', 'resources/[assets]/[media]/whip_media_clothing_female', 0, '')
-          ,@('https://github.com/WHIPFX/whip_media_clothing_female/releases/download/v1.0.0/whip_media_clothing_female-2.zip', 'resources/[assets]/[media]/whip_media_clothing_female', 0, '')
-          ,@('https://github.com/WHIPFX/whip_media_clothing_female/releases/download/v1.0.0/whip_media_clothing_female-3.zip', 'resources/[assets]/[media]/whip_media_clothing_female', 0, '')
-          ,@('https://github.com/WHIPFX/whip_media_clothing_female/releases/download/v1.0.0/whip_media_clothing_female-4.zip', 'resources/[assets]/[media]/whip_media_clothing_female', 0, '')
+          ,@('https://github.com/WHIPFX/whip_media_clothing_female/releases/download/v1.0.1/whip_media_clothing_female-1.zip', 'resources/[assets]/[media]/whip_media_clothing_female', 0, '')
+          ,@('https://github.com/WHIPFX/whip_media_clothing_female/releases/download/v1.0.1/whip_media_clothing_female-2.zip', 'resources/[assets]/[media]/whip_media_clothing_female', 0, '')
+          ,@('https://github.com/WHIPFX/whip_media_clothing_female/releases/download/v1.0.1/whip_media_clothing_female-3.zip', 'resources/[assets]/[media]/whip_media_clothing_female', 0, '')
+          ,@('https://github.com/WHIPFX/whip_media_clothing_female/releases/download/v1.0.1/whip_media_clothing_female-4.zip', 'resources/[assets]/[media]/whip_media_clothing_female', 0, '')
           ,@('https://github.com/WHIPFX/whip_media_props/releases/download/v1.0.1/whip_media_props-1.zip', 'resources/[assets]/[media]/whip_media_props', 0, '')
           ,@('https://github.com/WHIPFX/whip_media_props/releases/download/v1.0.1/whip_media_props-2.zip', 'resources/[assets]/[media]/whip_media_props', 0, '')
           ,@('https://github.com/WHIPFX/whip_media_props/releases/download/v1.0.1/whip_media_props-3.zip', 'resources/[assets]/[media]/whip_media_props', 0, '')
@@ -306,10 +306,10 @@ tasks:
       get 'https://github.com/WHIPFX/whip_media_clothing_male/releases/download/v1.0.0/whip_media_clothing_male-2.zip' 'resources/[assets]/[media]/whip_media_clothing_male' 0 ''
       get 'https://github.com/WHIPFX/whip_media_clothing_male/releases/download/v1.0.0/whip_media_clothing_male-3.zip' 'resources/[assets]/[media]/whip_media_clothing_male' 0 ''
       get 'https://github.com/WHIPFX/whip_media_clothing_male/releases/download/v1.0.0/whip_media_clothing_male-4.zip' 'resources/[assets]/[media]/whip_media_clothing_male' 0 ''
-      get 'https://github.com/WHIPFX/whip_media_clothing_female/releases/download/v1.0.0/whip_media_clothing_female-1.zip' 'resources/[assets]/[media]/whip_media_clothing_female' 0 ''
-      get 'https://github.com/WHIPFX/whip_media_clothing_female/releases/download/v1.0.0/whip_media_clothing_female-2.zip' 'resources/[assets]/[media]/whip_media_clothing_female' 0 ''
-      get 'https://github.com/WHIPFX/whip_media_clothing_female/releases/download/v1.0.0/whip_media_clothing_female-3.zip' 'resources/[assets]/[media]/whip_media_clothing_female' 0 ''
-      get 'https://github.com/WHIPFX/whip_media_clothing_female/releases/download/v1.0.0/whip_media_clothing_female-4.zip' 'resources/[assets]/[media]/whip_media_clothing_female' 0 ''
+      get 'https://github.com/WHIPFX/whip_media_clothing_female/releases/download/v1.0.1/whip_media_clothing_female-1.zip' 'resources/[assets]/[media]/whip_media_clothing_female' 0 ''
+      get 'https://github.com/WHIPFX/whip_media_clothing_female/releases/download/v1.0.1/whip_media_clothing_female-2.zip' 'resources/[assets]/[media]/whip_media_clothing_female' 0 ''
+      get 'https://github.com/WHIPFX/whip_media_clothing_female/releases/download/v1.0.1/whip_media_clothing_female-3.zip' 'resources/[assets]/[media]/whip_media_clothing_female' 0 ''
+      get 'https://github.com/WHIPFX/whip_media_clothing_female/releases/download/v1.0.1/whip_media_clothing_female-4.zip' 'resources/[assets]/[media]/whip_media_clothing_female' 0 ''
       get 'https://github.com/WHIPFX/whip_media_props/releases/download/v1.0.1/whip_media_props-1.zip' 'resources/[assets]/[media]/whip_media_props' 0 ''
       get 'https://github.com/WHIPFX/whip_media_props/releases/download/v1.0.1/whip_media_props-2.zip' 'resources/[assets]/[media]/whip_media_props' 0 ''
       get 'https://github.com/WHIPFX/whip_media_props/releases/download/v1.0.1/whip_media_props-3.zip' 'resources/[assets]/[media]/whip_media_props' 0 ''

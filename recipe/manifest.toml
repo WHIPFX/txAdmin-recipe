@@ -150,7 +150,7 @@ pictures = true
 [[section.resource]]
 name = "whip_media_clothing_female"
 repo = "WHIPFX/whip_media_clothing_female"
-tag = "v1.0.0"
+tag = "v1.0.1"
 dest = "./resources/[assets]/[media]/whip_media_clothing_female"
 github = "release-zips"
 parts = 4
