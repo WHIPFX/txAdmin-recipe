@@ -53,7 +53,7 @@ title = "WHIP"
 [[section.resource]]
 name = "whip_core"
 repo = "WHIPFX/whip_core"
-tag = "v1.6.0"
+tag = "v1.6.1"
 dest = "./resources/whip_core"
 github = "source"
 
