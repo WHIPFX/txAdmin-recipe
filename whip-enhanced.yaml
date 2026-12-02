@@ -72,9 +72,9 @@ tasks:
     dest: ./resources/whip_fuel
     timeoutSeconds: 1800
 
-  # whip_gunny v2.0.1, as its release's zips for this game (made by tools/release_zips.py)
+  # whip_gunny v2.0.2, as its release's zips for this game (made by tools/release_zips.py)
   - action: download_file
-    url: https://github.com/WHIPFX/whip_gunny/releases/download/v2.0.1/whip_gunny-enhanced-1.zip
+    url: https://github.com/WHIPFX/whip_gunny/releases/download/v2.0.2/whip_gunny-enhanced-1.zip
     path: ./tmp/whip_gunny-enhanced-1.zip
 
   - action: unzip
@@ -83,7 +83,7 @@ tasks:
     timeoutSeconds: 1800
 
   - action: download_file
-    url: https://github.com/WHIPFX/whip_gunny/releases/download/v2.0.1/whip_gunny-enhanced-2.zip
+    url: https://github.com/WHIPFX/whip_gunny/releases/download/v2.0.2/whip_gunny-enhanced-2.zip
     path: ./tmp/whip_gunny-enhanced-2.zip
 
   - action: unzip
