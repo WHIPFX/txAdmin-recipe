@@ -67,7 +67,7 @@ github = "source"
 [[section.resource]]
 name = "whip_autos_shop"
 repo = "WHIPFX/whip_autos_shop"
-tag = "v1.0.1"
+tag = "v1.0.2"
 dest = "./resources/whip_autos_shop"
 github = "release-zips"
 parts = { legacy = 1, enhanced = 1 }
