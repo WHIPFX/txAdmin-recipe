@@ -202,10 +202,10 @@ tasks:
       [IO.Directory]::CreateDirectory($tmp) | Out-Null
       # url, folder, size and sha256 (0 and '' when not known)
       $parts = @(
-          ,@('https://github.com/WHIPFX/whip_media_clothing_male/releases/download/v1.0.0/whip_media_clothing_male-1.zip', 'resources/[assets]/[media]/whip_media_clothing_male', 0, '')
-          ,@('https://github.com/WHIPFX/whip_media_clothing_male/releases/download/v1.0.0/whip_media_clothing_male-2.zip', 'resources/[assets]/[media]/whip_media_clothing_male', 0, '')
-          ,@('https://github.com/WHIPFX/whip_media_clothing_male/releases/download/v1.0.0/whip_media_clothing_male-3.zip', 'resources/[assets]/[media]/whip_media_clothing_male', 0, '')
-          ,@('https://github.com/WHIPFX/whip_media_clothing_male/releases/download/v1.0.0/whip_media_clothing_male-4.zip', 'resources/[assets]/[media]/whip_media_clothing_male', 0, '')
+          ,@('https://github.com/WHIPFX/whip_media_clothing_male/releases/download/v1.0.1/whip_media_clothing_male-1.zip', 'resources/[assets]/[media]/whip_media_clothing_male', 0, '')
+          ,@('https://github.com/WHIPFX/whip_media_clothing_male/releases/download/v1.0.1/whip_media_clothing_male-2.zip', 'resources/[assets]/[media]/whip_media_clothing_male', 0, '')
+          ,@('https://github.com/WHIPFX/whip_media_clothing_male/releases/download/v1.0.1/whip_media_clothing_male-3.zip', 'resources/[assets]/[media]/whip_media_clothing_male', 0, '')
+          ,@('https://github.com/WHIPFX/whip_media_clothing_male/releases/download/v1.0.1/whip_media_clothing_male-4.zip', 'resources/[assets]/[media]/whip_media_clothing_male', 0, '')
           ,@('https://github.com/WHIPFX/whip_media_clothing_female/releases/download/v1.0.1/whip_media_clothing_female-1.zip', 'resources/[assets]/[media]/whip_media_clothing_female', 0, '')
           ,@('https://github.com/WHIPFX/whip_media_clothing_female/releases/download/v1.0.1/whip_media_clothing_female-2.zip', 'resources/[assets]/[media]/whip_media_clothing_female', 0, '')
           ,@('https://github.com/WHIPFX/whip_media_clothing_female/releases/download/v1.0.1/whip_media_clothing_female-3.zip', 'resources/[assets]/[media]/whip_media_clothing_female', 0, '')
@@ -301,10 +301,10 @@ tasks:
         unzip -o -q "$file" -d "$2"
       }
 
-      get 'https://github.com/WHIPFX/whip_media_clothing_male/releases/download/v1.0.0/whip_media_clothing_male-1.zip' 'resources/[assets]/[media]/whip_media_clothing_male' 0 ''
-      get 'https://github.com/WHIPFX/whip_media_clothing_male/releases/download/v1.0.0/whip_media_clothing_male-2.zip' 'resources/[assets]/[media]/whip_media_clothing_male' 0 ''
-      get 'https://github.com/WHIPFX/whip_media_clothing_male/releases/download/v1.0.0/whip_media_clothing_male-3.zip' 'resources/[assets]/[media]/whip_media_clothing_male' 0 ''
-      get 'https://github.com/WHIPFX/whip_media_clothing_male/releases/download/v1.0.0/whip_media_clothing_male-4.zip' 'resources/[assets]/[media]/whip_media_clothing_male' 0 ''
+      get 'https://github.com/WHIPFX/whip_media_clothing_male/releases/download/v1.0.1/whip_media_clothing_male-1.zip' 'resources/[assets]/[media]/whip_media_clothing_male' 0 ''
+      get 'https://github.com/WHIPFX/whip_media_clothing_male/releases/download/v1.0.1/whip_media_clothing_male-2.zip' 'resources/[assets]/[media]/whip_media_clothing_male' 0 ''
+      get 'https://github.com/WHIPFX/whip_media_clothing_male/releases/download/v1.0.1/whip_media_clothing_male-3.zip' 'resources/[assets]/[media]/whip_media_clothing_male' 0 ''
+      get 'https://github.com/WHIPFX/whip_media_clothing_male/releases/download/v1.0.1/whip_media_clothing_male-4.zip' 'resources/[assets]/[media]/whip_media_clothing_male' 0 ''
       get 'https://github.com/WHIPFX/whip_media_clothing_female/releases/download/v1.0.1/whip_media_clothing_female-1.zip' 'resources/[assets]/[media]/whip_media_clothing_female' 0 ''
       get 'https://github.com/WHIPFX/whip_media_clothing_female/releases/download/v1.0.1/whip_media_clothing_female-2.zip' 'resources/[assets]/[media]/whip_media_clothing_female' 0 ''
       get 'https://github.com/WHIPFX/whip_media_clothing_female/releases/download/v1.0.1/whip_media_clothing_female-3.zip' 'resources/[assets]/[media]/whip_media_clothing_female' 0 ''

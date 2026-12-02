@@ -141,7 +141,7 @@ note = "Each as its release's zips, made by tools/release_zips.py"
 [[section.resource]]
 name = "whip_media_clothing_male"
 repo = "WHIPFX/whip_media_clothing_male"
-tag = "v1.0.0"
+tag = "v1.0.1"
 dest = "./resources/[assets]/[media]/whip_media_clothing_male"
 github = "release-zips"
 parts = 4
