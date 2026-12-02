@@ -177,7 +177,7 @@ pictures = true
 [[section.resource]]
 name = "whip_media_map"
 repo = "WHIPFX/whip_media_map"
-tag = "v1.1.0"
+tag = "v1.1.1"
 dest = "./resources/[assets]/[media]/whip_media_map"
 github = "release-zips"
 parts = { legacy = 2, enhanced = 2 }
