@@ -103,7 +103,7 @@ tasks:
 
   - action: download_github
     src: WHIPFX/whip_rope
-    ref: v1.0.1
+    ref: v1.0.2
     dest: ./resources/whip_rope
 
   - action: download_github

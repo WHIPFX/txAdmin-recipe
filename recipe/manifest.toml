@@ -122,7 +122,7 @@ github = "source"
 [[section.resource]]
 name = "whip_rope"
 repo = "WHIPFX/whip_rope"
-tag = "v1.0.1"
+tag = "v1.0.2"
 dest = "./resources/whip_rope"
 github = "source"
 
