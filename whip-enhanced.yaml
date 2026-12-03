@@ -54,7 +54,7 @@ tasks:
 
   - action: download_github
     src: WHIPFX/whip_chat
-    ref: v1.2.1
+    ref: v1.2.2
     dest: ./resources/whip_chat
 
   - action: download_github

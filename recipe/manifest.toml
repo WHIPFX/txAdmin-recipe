@@ -76,7 +76,7 @@ note = "whip_autos_shop {tag}, as its release's zips for this game (made by tool
 [[section.resource]]
 name = "whip_chat"
 repo = "WHIPFX/whip_chat"
-tag = "v1.2.1"
+tag = "v1.2.2"
 dest = "./resources/whip_chat"
 github = "source"
 
