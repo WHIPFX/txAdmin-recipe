@@ -99,7 +99,7 @@ note = "whip_fuel {tag}, as its release's zips for this game (made by tools/rele
 [[section.resource]]
 name = "whip_gunny"
 repo = "WHIPFX/whip_gunny"
-tag = "v2.0.2"
+tag = "v2.0.3"
 dest = "./resources/whip_gunny"
 github = "release-zips"
 parts = { legacy = 2, enhanced = 2 }
