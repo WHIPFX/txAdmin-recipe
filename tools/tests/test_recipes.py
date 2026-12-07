@@ -27,7 +27,11 @@ class Committed(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             self.assertEqual(recipes.main(["--out", tmp]), 0)
             stale = Path(tmp) / "whip-legacy.yaml"
-            stale.write_bytes(stale.read_bytes().replace(b"v1.1.0", b"v1.0.9"))
+            # a resource's tag moved back, as if the recipe missed a release (any tag the manifest has today)
+            tag = f"ref: {recipes.load_manifest().resources[0].tag}".encode()
+            text = stale.read_bytes()
+            self.assertIn(tag, text)
+            stale.write_bytes(text.replace(tag, b"ref: v0.0.1"))
             self.assertEqual(recipes.main(["--check", "--out", tmp]), 1)
 
 
