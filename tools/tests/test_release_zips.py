@@ -32,6 +32,24 @@ class GameSets(unittest.TestCase):
             release_zips.game_sets(files("stream/a.ydr", "stream/b.ydr", "stream_enhanced/a.ydr"))
 
 
+class GameManifest(unittest.TestCase):
+    MANIFEST = (b"-- stream/ is for Legacy\n"
+                b"data_file 'DLC_ITYP_REQUEST' 'stream/a.ytyp'\n"
+                b'data_file "DLC_ITYP_REQUEST" "stream/b/c.ytyp"\n'
+                b"files { 'data/stream/x.meta', 'my_stream/y.meta' }\n")
+
+    def test_enhanced_names_stream_enhanced(self) -> None:
+        self.assertEqual(release_zips.game_manifest("enhanced", self.MANIFEST),
+                         b"-- stream/ is for Legacy\n"
+                         b"data_file 'DLC_ITYP_REQUEST' 'stream_enhanced/a.ytyp'\n"
+                         b'data_file "DLC_ITYP_REQUEST" "stream_enhanced/b/c.ytyp"\n'
+                         b"files { 'data/stream/x.meta', 'my_stream/y.meta' }\n")
+
+    def test_other_sets_are_unchanged(self) -> None:
+        for game in ("legacy", ""):
+            self.assertEqual(release_zips.game_manifest(game, self.MANIFEST), self.MANIFEST)
+
+
 class ZipSet(unittest.TestCase):
     def test_names(self) -> None:
         self.assertEqual(release_zips.zip_set("whip_x", "whip_x-3.zip"), "")
