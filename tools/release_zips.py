@@ -8,8 +8,9 @@ them all into the resource's folder.
 
 A resource with models for both games (stream/ for Legacy, stream_enhanced/ for GTA V Enhanced) gets a set of zips for
 each game, <repo>-legacy-<n>.zip and <repo>-enhanced-<n>.zip, each without the other game's folder: a server only ever
-uses its own game's. Every other resource gets one set, <repo>-<n>.zip. A rebuild replaces only the sets it makes, so
-the one set an older release had stays for the recipes that still name it.
+uses its own game's. The Enhanced set's fxmanifest.lua names stream_enhanced/ wherever the resource's names stream/
+(its data_file lines), since Enhanced's server checks those paths. Every other resource gets one set, <repo>-<n>.zip.
+A rebuild replaces only the sets it makes, so the one set an older release had stays for the recipes that still name it.
 
 GitHub runs it: each such resource has templates/release-zips.yml as .github/workflows/release-zips.yml, which runs
 .github/workflows/release-zips.yml here when it publishes a release, and the Recipe update (tools/recipe_update.py) then
@@ -37,6 +38,14 @@ UNZIP_TIMEOUT = 1800
 FIXED_TIME = (2000, 1, 1, 0, 0, 0)  # every entry gets this time, so the same files give the same zips
 # Each game's zips leave out the other game's folder
 GAMES = {"legacy": "stream_enhanced/", "enhanced": "stream/"}
+MANIFESTS = {"fxmanifest.lua", "__resource.lua"}
+
+
+def game_manifest(game, data):
+    """The manifest as the game's set ships it: Enhanced's has no stream/, so its paths there go to stream_enhanced/."""
+    if game != "enhanced":
+        return data
+    return re.sub(rb"(['\"])stream/", rb"\1stream_enhanced/", data)
 
 
 def game_sets(files):
@@ -100,14 +109,17 @@ class Blobs:
         self.git.wait()
 
 
-def write_zip(zip_path, blobs, files):
+def write_zip(zip_path, blobs, files, game=""):
     with zipfile.ZipFile(zip_path, "w") as z:
         for path, sha in files:
             info = zipfile.ZipInfo(path, FIXED_TIME)
             info.external_attr = 0o644 << 16
             stored = os.path.splitext(path)[1].lower() in STORED
             info.compress_type = zipfile.ZIP_STORED if stored else zipfile.ZIP_DEFLATED
-            z.writestr(info, blobs.read(sha), compresslevel=None if stored else 9)
+            data = blobs.read(sha)
+            if path in MANIFESTS:
+                data = game_manifest(game, data)
+            z.writestr(info, data, compresslevel=None if stored else 9)
 
 
 def recipe_tasks(repo, tag, dest, names):
@@ -168,7 +180,7 @@ def main():
             counts[game] = len(parts)
             for i, part in enumerate(parts, 1):
                 name = f"{repo}-{game}-{i}.zip" if game else f"{repo}-{i}.zip"
-                write_zip(os.path.join(out, name), blobs, part)
+                write_zip(os.path.join(out, name), blobs, part, game)
                 names.append(name)
                 print(f"  {name}: {len(part)} files, {os.path.getsize(os.path.join(out, name)) / 1048576:.1f} MiB",
                       file=sys.stderr)
