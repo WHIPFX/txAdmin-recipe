@@ -159,7 +159,7 @@ pictures = true
 [[section.resource]]
 name = "whip_media_props"
 repo = "WHIPFX/whip_media_props"
-tag = "v1.0.2"
+tag = "v1.0.3"
 dest = "./resources/[assets]/[media]/whip_media_props"
 github = "release-zips"
 parts = 3
