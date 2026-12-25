@@ -170,9 +170,9 @@ tasks:
     ref: 2.7.1
     dest: ./resources/[assets]/bob74_ipl
 
-  # ---- oxmysql: WHIPFX's fork (2.14.3 with the P-001 fix), its release build, into [ox] ------------------------------
+  # ---- oxmysql: WHIPFX's fork (2.15.0 with the P-001 fix), its release build, into [ox] ------------------------------
   - action: download_file
-    url: https://github.com/WHIPFX/oxmysql/releases/download/v2.14.3-whip.1/oxmysql.zip
+    url: https://github.com/WHIPFX/oxmysql/releases/download/v2.15.0-whip.1/oxmysql.zip
     path: ./tmp/oxmysql.zip
 
   - action: unzip
