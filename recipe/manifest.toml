@@ -225,12 +225,12 @@ dest = "./resources/[assets]/bob74_ipl"
 github = "source"
 
 [[section]]
-title = "oxmysql: WHIPFX's fork (2.14.3 with the P-001 fix), its release build, into [ox]"
+title = "oxmysql: WHIPFX's fork (2.15.0 with the P-001 fix), its release build, into [ox]"
 
 [[section.resource]]
 name = "oxmysql"
 repo = "WHIPFX/oxmysql"
-tag = "v2.14.3-whip.1"
+tag = "v2.15.0-whip.1"
 dest = "./resources/[ox]"
 github = "release-asset"
 asset = "oxmysql.zip"
